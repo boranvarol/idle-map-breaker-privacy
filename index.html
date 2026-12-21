@@ -12,38 +12,62 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p><strong>Effective Date:</strong> December 18, 2026</p>
+  <p><strong>Effective Date:</strong> December 21, 2026</p>
   <p><strong>BV Games</strong> ("we", "our", or "us") built the <strong>Idle Map Breaker</strong> mobile game as an ad-supported application. This page informs users regarding our policies with the collection, use, and disclosure of Personal Information.</p>
 
   <h2>1. Information Collection and Use</h2>
-  <p>We do not operate our own backend servers to directly collect or store personally identifiable information (such as your real name, address, or phone number). By default, your game progress and settings are stored locally on your device.</p>
-  <p>If you choose to sign in with <strong>Google Play Games</strong>, the app accesses your Play Games profile (Player ID and Display Name) solely to display your signed-in status and to save/restore your game progress using Google's Cloud Save (Snapshots) service.</p>
+  <p>We do not operate our own backend servers to directly collect or store personally identifiable information (such as your real name, address, or phone number). Your game progress and settings (such as language and audio preferences, collected countries, upgrades, timestamps used to calculate offline earnings, and daily ad-reward counters) are stored locally on your device.</p>
+  <p><strong>Google Play Games (automatic connection and Cloud Save).</strong> The game has no in-game sign-in or sign-out button. When the game starts or returns to the foreground, it silently checks whether a Google Play Games account is signed in on your device. If one is, the game connects to it automatically using the account currently selected in the Google Play Games app. Depending on your Play Games settings (for example "Ask each time"), Google's own interface may ask you which account to use; this screen is provided by Google, not by the game. If you are signed out of Google Play Games, the game does not connect and does not ask you to sign in, and it runs using local progress only.</p>
+  <p>While connected, the app accesses your Play Games profile (Player ID and Display Name) solely to identify which account your progress belongs to, to show the connection status in Settings, and to save and restore your game progress using Google's Cloud Save (Snapshots) service. The saved data consists of your game progress and related game state (for example stage, balls, upgrades, collected countries, and an in-app review flag). We do not receive or have access to this data on our own servers; it is stored by Google within your Play Games account.</p>
+  <p>Local progress and cloud progress are kept separate. Progress made while not connected stays on your device. When you connect to an account, that account's cloud progress is used; if you later become signed out of Play Games, the game returns to your local progress. When you connect an account for the first time on a device that already has local progress and that account has no cloud save, the existing local progress may be uploaded to that account as its first cloud save.</p>
+  <p>The game also reads your device's language setting locally to choose the default game language. This information is not sent to us.</p>
 
   <h2>2. Third-Party Services</h2>
   <p>The app uses third-party services provided by Google that may collect information used to identify your device for advertising, cloud synchronization, app updates, analytics, and fraud prevention:</p>
   <ul>
     <li><strong>Google AdMob:</strong> Used to display banner and rewarded advertisements. AdMob may collect your device's Advertising ID, IP address (for approximate location), device information, and ad interaction data.</li>
-    <li><strong>Google Play Games Services:</strong> Optional service used for player authentication and cloud save synchronization of your game progress.</li>
+    <li><strong>Google Play Games Services:</strong> Used for player authentication and cloud save synchronization of your game progress, as described in Section 1.</li>
     <li><strong>Google Play Core (In-App Review &amp; App Update):</strong> Used to verify that you have the latest version of the game and to present optional in-app rating prompts.</li>
+    <li><strong>Google Analytics for Firebase:</strong> Used to understand how the app is used and to improve it. It may automatically collect an app-instance identifier, device and app information (such as device model, operating system version, app version, and language), approximate location derived from IP address, and basic usage events such as app opens and sessions. It may also use the Advertising ID. Because AdMob is linked to Firebase, ad impression and revenue events may also be processed.</li>
   </ul>
-  <p>You can review Google's Privacy Policy here: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+  <p>These services process data under Google's own privacy policies. You can review Google's Privacy Policy here: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+  <p>We do not sell your personal information. Information is shared only with the Google services listed above, as needed to provide the features described in this policy.</p>
 
   <h2>3. Advertising Consent &amp; Your Choices</h2>
-  <p>Where required by law (such as in the EEA, UK, or certain US states), we ask for your consent before serving personalized ads. When required in your region, you can review or change your ad privacy preferences directly inside the game via <strong>Settings &gt; Ad Privacy Options</strong>.</p>
+  <p>Where required by law (such as in the EEA, UK, or certain US states), we ask for your consent before serving personalized ads. When required in your region, you can review or change your ad privacy preferences directly inside the game via <strong>Settings &gt; Ad Privacy Options</strong>. You can also reset or delete your Advertising ID, or opt out of ad personalization, in your Android device settings (Settings &gt; Privacy / Google &gt; Ads).</p>
 
-  <h2>4. Local Notifications</h2>
-  <p>If you grant notification permission (<code>POST_NOTIFICATIONS</code>), the game schedules local reminder notifications directly on your device (such as when offline earnings reach the maximum cap or new countries unlock). No personal data is transmitted to external servers for this feature, and you can disable notifications at any time in your device settings.</p>
+  <h2>4. App Permissions</h2>
+  <p>The game requests only the following permissions:</p>
+  <ul>
+    <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: to show ads, connect to Google Play Games for Cloud Save, check for app updates, and detect whether you are online.</li>
+    <li><code>POST_NOTIFICATIONS</code>: to show the optional local reminder notifications described in Section 5.</li>
+  </ul>
+  <p>The game does not access your contacts, camera, microphone, precise location, or files outside the app. The advertising services may use the Advertising ID as described in Section 2.</p>
 
-  <h2>5. Data Retention and Deletion</h2>
-  <p>Local game data can be cleared at any time by clearing the app's storage or uninstalling the game. If you used Google Play Games Cloud Save, you can manage or delete your Play Games data directly through your Google Account / Google Play Games app settings. You may also contact us if you have any questions about data deletion.</p>
+  <h2>5. Local Notifications</h2>
+  <p>If you grant notification permission (<code>POST_NOTIFICATIONS</code>), the game schedules local reminder notifications directly on your device (such as when offline earnings reach the maximum cap or new countries unlock, or as a reminder after a long absence). These are scheduled with inexact system alarms and are cancelled when you return to the game. No personal data is transmitted to external servers for this feature, and you can disable notifications at any time in your device settings.</p>
 
-  <h2>6. Children's Privacy</h2>
-  <p>This game is not directed toward children under the age of 13. We do not knowingly collect personally identifiable information from children under 13.</p>
+  <h2>6. Links and Sharing</h2>
+  <p>The Privacy Policy, Share, and Rate Us options in Settings open external pages (such as this policy in your browser, or the game's Google Play Store page). The Share option only prepares a text message with a link to the game; the game does not read your contacts or send the message itself. Once you leave the game, the websites and apps you open are governed by their own privacy policies.</p>
 
-  <h2>7. Changes to This Privacy Policy</h2>
+  <h2>7. Data Retention and Deletion</h2>
+  <ul>
+    <li><strong>Local data:</strong> can be cleared at any time by clearing the app's storage or uninstalling the game.</li>
+    <li><strong>Cloud Save:</strong> if you used Google Play Games Cloud Save, you can manage or delete your Play Games data directly through your Google Account / Google Play Games app settings. If your saved game data is deleted there, the game will start again from the beginning the next time it connects and will not restore the deleted progress. Signing out of Google Play Games does not delete your progress; the game simply continues with your local progress.</li>
+    <li><strong>Advertising and analytics data:</strong> is held by Google. You can manage it through your Google Account and Android device settings (see Section 3).</li>
+  </ul>
+  <p>You may also contact us if you have any questions about data deletion.</p>
+
+  <h2>8. Your Rights</h2>
+  <p>Depending on where you live (for example in the EEA, UK, or California), you may have rights regarding your personal data, such as access, correction, deletion, and withdrawal of consent. Because we do not keep your personal data on our own servers, most of these choices are available directly through the controls described in this policy and in your Google Account. You may contact us if you need help.</p>
+
+  <h2>9. Children's Privacy</h2>
+  <p>This game is not directed toward children under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you believe a child has provided information through the game, please contact us so we can help resolve it.</p>
+
+  <h2>10. Changes to This Privacy Policy</h2>
   <p>We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
 
-  <h2>8. Contact Us</h2>
+  <h2>11. Contact Us</h2>
   <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: <strong>boranvarol@gmail.com</strong></p>
 </body>
 </html>
